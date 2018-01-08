@@ -1,0 +1,1 @@
+This command is obsolete. Use combination of [hd-to-ec](bx-hd-to-ec) and [ec-to-wif](bx-ec-to-wif) instead.
